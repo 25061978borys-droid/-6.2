@@ -1,0 +1,47 @@
+﻿  Hex.cpp
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(19,11): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Hex.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(20,19): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Hex.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(21,63): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Hex.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(22,27): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Hex.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(23,36): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Hex.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(27,39): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Hex.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.cpp(24,12): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+D:\ООП (навчання)\№6.2\№6.2\Hex.cpp(28,20): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+D:\ООП (навчання)\№6.2\№6.2\Hex.cpp(33,64): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+D:\ООП (навчання)\№6.2\№6.2\Hex.cpp(39,28): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+D:\ООП (навчання)\№6.2\№6.2\Hex.cpp(44,37): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+D:\ООП (навчання)\№6.2\№6.2\Hex.cpp(56,40): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  Source.cpp
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(19,11): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(20,19): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(21,63): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(22,27): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(23,36): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Hex.h(27,39): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\ООП (навчання)\№6.2\№6.2\Source.cpp(68,34): warning C4101: 'e': unreferenced local variable
+  Generating Code...
+  №6.2.vcxproj -> D:\ООП (навчання)\№6.2\№6.2\x64\Debug\№6.2.exe
